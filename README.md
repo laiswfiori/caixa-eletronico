@@ -1,30 +1,39 @@
 # 🏧 Caixa Eletrônico – C# (Windows Forms)
 
-Aplicação de **Caixa Eletrônico desenvolvida em C# com Windows Forms**, que simula as principais operações bancárias por meio de uma interface gráfica simples e intuitiva.
+Aplicação desktop de **Caixa Eletrônico desenvolvida em C# com Windows Forms**, que simula as principais operações bancárias por meio de uma interface gráfica simples e intuitiva.
 
-O projeto foi desenvolvido com foco em **Programação Orientada a Objetos**, boas práticas e aplicação de conceitos fundamentais do desenvolvimento desktop.
-
----
-
-## 📌 Funcionalidades
-
-- 💰 Depósito de valores  
-- 💸 Saque com validação de saldo  
-- 🔁 Transferência entre contas  
-- 📄 Consulta de extrato bancário  
-- 🔐 Login de usuário  
-- 👤 Separação de acesso entre **Administrador** e **Cliente**
+O sistema reproduz um cenário básico de operações bancárias, com controle de acesso e separação de perfis de usuário.
 
 ---
 
-## 🛠 Tecnologias Utilizadas
+## 🎯 Objetivo do Projeto
 
-- C#
-- .NET
-- Windows Forms
-- Programação Orientada a Objetos (POO)
-- Padrão de Projeto **Singleton**
-- Data Binding (`BindingSource`)
+Desenvolver uma aplicação desktop para praticar conceitos de **Programação Orientada a Objetos**, **organização de código** e **desenvolvimento de interfaces gráficas**, simulando o funcionamento de um caixa eletrônico.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- Linguagem:
+  - C#
+- Frameworks e Plataformas:
+  - .NET
+  - Windows Forms
+- Conceitos e Padrões:
+  - Programação Orientada a Objetos (POO)
+  - Padrão de Projeto Singleton
+  - Data Binding (`BindingSource`)
+
+---
+
+## ⚙️ Funcionalidades
+
+- Depósito de valores
+- Saque com validação de saldo
+- Transferência entre contas
+- Consulta de extrato bancário
+- Login de usuário
+- Separação de acesso entre **Administrador** e **Cliente**
 
 ---
 
@@ -32,30 +41,31 @@ O projeto foi desenvolvido com foco em **Programação Orientada a Objetos**, bo
 
 - Classes e métodos
 - Encapsulamento
-- Controle de formulários
-- Padrão Singleton para gerenciamento centralizado das contas
 - Manipulação de eventos
+- Controle de formulários
 - Interface gráfica com múltiplas telas
+- Padrão Singleton para gerenciamento centralizado das contas
 
 ---
 
-## 🖥 Interface
+## ▶️ Como Executar o Projeto
 
-A aplicação possui telas para:
-- Menu inicial
-- Login
-- Operações bancárias (depósito, saque e transferência)
-- Consulta de extrato
-- Área administrativa
+### Pré-requisitos
 
----
+- .NET SDK instalado
+- Visual Studio
+- Git
 
-## 🚀 Como Executar o Projeto
+### Passo a passo
 
-1. Clone este repositório:
+1. Clone o repositório:
    ```bash
    git clone https://github.com/seu-usuario/caixa-eletronico.git
 
 2. Abra o projeto no Visual Studio
 3. Certifique-se de que o projeto está configurado como Windows Forms App
 4. Execute a aplicação (F5)
+
+--- 
+
+Projeto desenvolvido com foco em aprendizado, organização de código e aplicação de boas práticas de desenvolvimento.
