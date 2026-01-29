@@ -55,3 +55,7 @@ A aplicação possui telas para:
 1. Clone este repositório:
    ```bash
    git clone https://github.com/seu-usuario/caixa-eletronico.git
+
+2. Abra o projeto no Visual Studio
+3. Certifique-se de que o projeto está configurado como Windows Forms App
+4. Execute a aplicação (F5)
